@@ -24,6 +24,14 @@ Enter file contents here<div align="center">
 
 ---
 
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=J7pultra&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</div>
+
+---
+
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -51,8 +59,16 @@ Enter file contents here<div align="center">
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=J7pultra&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc&text_color=e6edf3" alt="J7pultra GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J7pultra&layout=compact&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e6edf3" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=J7pultra&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=c084fc&text_color=e6edf3" alt="J7pultra GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J7pultra&layout=compact&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e6edf3" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=J7pultra&theme=tokyonight&hide_border=true&background=0d1117&ring=c084fc&fire=c084fc&currStreakLabel=c084fc" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=J7pultra&bg_color=0d1117&color=c084fc&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 </div>
 
 ---
