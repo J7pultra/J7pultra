@@ -5,7 +5,7 @@
 <br />
 
 <img src="https://komarev.com/ghpvc/?username=J7pultra&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
-[![Repositories](https://img.shields.io/badge/Focus-Systems%20%C2%B7%20AI%2F%20MCP%20%C2%B7%20Full--Stack-0d1117?style=for-the-badge&logo=github&logoColor=c084fc)](https://github.com/J7pultra?tab=repositories)
+<a href="https://github.com/J7pultra?tab=repositories"><img src="https://img.shields.io/badge/Focus-Systems%20%C2%B7%20AI%2F%20MCP%20%C2%B7%20Full--Stack-0d1117?style=for-the-badge&logo=github&logoColor=c084fc" alt="Repositories" /></a>
 
 </div>
 
