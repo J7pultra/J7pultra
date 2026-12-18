@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="J7pultra — Systems, AI &amp; Full-Stack Engineer">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080614">
+        <animate attributeName="stop-color" values="#080614;#130B2C;#080614" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#1E1044">
+        <animate attributeName="stop-color" values="#1E1044;#31146E;#1E1044" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#6D28D9">
+        <animate attributeName="stop-color" values="#6D28D9;#4F46E5;#6D28D9" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="pOrb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pOrb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="pGrid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M 42 0 L 0 0 0 42" fill="none" stroke="#C4B5FD" stroke-width="0.6" stroke-opacity="0.10"/>
+    </pattern>
+    <clipPath id="pClip"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#pClip)">
+    <rect width="1200" height="300" fill="url(#pBg)"/>
+    <rect width="1200" height="300" fill="url(#pGrid)">
+      <animateTransform attributeName="transform" type="translate" values="0,0;42,0;0,0" dur="19s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="940" cy="80" r="210" fill="url(#pOrb1)">
+      <animate attributeName="cx" values="940;880;940" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="190" cy="270" r="190" fill="url(#pOrb2)">
+      <animate attributeName="r" values="190;225;190" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Orbital rings on right -->
+    <g transform="translate(970, 150)">
+      <circle r="102" fill="none" stroke="#A78BFA" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="8 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="72" fill="none" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="44" fill="#1E1044" fill-opacity="0.65" stroke="#C084FC" stroke-opacity="0.65" stroke-width="1.6"/>
+      <text x="0" y="7" text-anchor="middle" fill="#FFFFFF" font-family="Consolas, ui-monospace, monospace" font-size="22" font-weight="800">&lt;/&gt;</text>
+      <circle cx="102" cy="0" r="5" fill="#22D3EE">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-72" cy="0" r="4" fill="#E879F9">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g transform="translate(76, 48)">
+      <rect width="268" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.10" stroke="#C4B5FD" stroke-opacity="0.35"/>
+      <circle cx="17" cy="14" r="4.2" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+      </circle>
+      <text x="31" y="18.5" fill="#EDE9FE" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em">AVAILABLE · BUILDING SYSTEMS</text>
+    </g>
+
+    <text x="76" y="138" fill="#FFFFFF" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.02em">
+      Hi, I'm Huam
+    </text>
+    <text x="78" y="172" fill="#DDD6FE" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="19" font-weight="500">
+      @J7pultra · Full-Stack, AI/MCP &amp; Native Systems Engineer
+    </text>
+
+    <rect x="76" y="198" width="540" height="2" rx="1" fill="#C084FC" fill-opacity="0.22"/>
+    <rect x="76" y="198" width="170" height="2" rx="1" fill="url(#pSweep)">
+      <animate attributeName="x" values="76;446;76" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <g transform="translate(76, 224)" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600">
+      <rect width="128" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#C4B5FD" stroke-opacity="0.30"/>
+      <text x="64" y="20.5" text-anchor="middle" fill="#F5F3FF">🦀 Rust &amp; Tauri</text>
+      <g transform="translate(140, 0)">
+        <rect width="124" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#C4B5FD" stroke-opacity="0.30"/>
+        <text x="62" y="20.5" text-anchor="middle" fill="#F5F3FF">🐹 Go · VPN</text>
+      </g>
+      <g transform="translate(276, 0)">
+        <rect width="142" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#C4B5FD" stroke-opacity="0.30"/>
+        <text x="71" y="20.5" text-anchor="middle" fill="#F5F3FF">☕ Java · Spring</text>
+      </g>
+      <g transform="translate(430, 0)">
+        <rect width="146" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.10" stroke="#C4B5FD" stroke-opacity="0.30"/>
+        <text x="73" y="20.5" text-anchor="middle" fill="#F5F3FF">🤖 AI · MCP · React</text>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="19.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.24" stroke-width="1.5"/>
+  </g>
+</svg>
